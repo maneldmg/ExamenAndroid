@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/navigation"
+    app:startDestination="@id/incidenciesFragment">
+
+    <fragment
+        android:id="@+id/llistatFragment"
+        android:name="com.maneldam.examenandroid.ui.LlistatFragment"
+        android:label="fragment_llistat"
+        tools:layout="@layout/fragment_llistat" />
+    <fragment
+        android:id="@+id/incidenciesFragment"
+        android:name="com.maneldam.examenandroid.ui.IncidenciesFragment"
+        android:label="fragment_incidencies"
+        tools:layout="@layout/fragment_incidencies" >
+        <action
+            android:id="@+id/action_incidenciesFragment_to_llistatFragment"
+            app:destination="@id/llistatFragment" />
+    </fragment>
+</navigation>
